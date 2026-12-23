@@ -1,6 +1,6 @@
 #!/bin/sh
 # Installs pg-ts-proxy:
-#   curl -fsSL https://raw.githubusercontent.com/fordnox/pproxy/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/fordnox/pg-ts-proxy/main/install.sh | sh
 #
 # Optional environment variables (set them on the `sh` side of the pipe):
 #   PG_TS_PROXY_INSTALL_DIR  where to install (default: /usr/local/bin)
@@ -27,7 +27,7 @@ download() {
 main() {
   dir="${PG_TS_PROXY_INSTALL_DIR:-/usr/local/bin}"
   ref="${PG_TS_PROXY_REF:-main}"
-  url="https://raw.githubusercontent.com/fordnox/pproxy/${ref}/pg-ts-proxy"
+  url="https://raw.githubusercontent.com/fordnox/pg-ts-proxy/${ref}/pg-ts-proxy"
   dest="${dir}/pg-ts-proxy"
 
   command -v bash >/dev/null 2>&1 || die "pg-ts-proxy needs bash. Install it and try again."
